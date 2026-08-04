@@ -1,0 +1,6 @@
+{
+  "name": "Minimalist Personal Portfolio",
+  "description": "A modern, minimalist personal portfolio website built with React, Tailwind CSS, and Motion, inspired by Apple, Linear, and Vercel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
