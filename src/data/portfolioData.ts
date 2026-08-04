@@ -18,7 +18,7 @@ export const PERSONAL_INFO = {
     email: 'mailto:alex.rivera@example.com',
   },
   avatarUrl: 'Images/pic.png',
-  aboutImageUrl: 'Images/pic.png',
+  aboutImageUrl: 'Images/pic2.png',
 };
 
 export const STATS: StatItem[] = [
