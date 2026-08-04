@@ -17,8 +17,8 @@ export const PERSONAL_INFO = {
     dribbble: 'https://dribbble.com',
     email: 'mailto:alex.rivera@example.com',
   },
-  avatarUrl: '/Image/pic.png',
-  aboutImageUrl: 'Image/pic.png',
+  avatarUrl: '/Images/pic.png',
+  aboutImageUrl: 'Images/pic.png',
 };
 
 export const STATS: StatItem[] = [
