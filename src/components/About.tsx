@@ -54,7 +54,7 @@ export const About: React.FC<AboutProps> = ({ darkMode, onOpenResumeModal }) => 
               <div className="aspect-[4/5] rounded-2xl overflow-hidden relative">
                 <img
                   src={PERSONAL_INFO.aboutImageUrl}
-                  alt="About Alex Rivera"
+                  alt="About Ramya shree"
                   referrerPolicy="no-referrer"
                   className="w-full h-full object-cover object-center"
                 />
@@ -80,7 +80,7 @@ export const About: React.FC<AboutProps> = ({ darkMode, onOpenResumeModal }) => 
           >
             <div className="space-y-4">
               <h3 className={`text-2xl font-bold ${darkMode ? 'text-white' : 'text-zinc-900'}`}>
-                Hi, I'm Alex Rivera 👋
+                Hi, I'm Ramya shree 👋
               </h3>
               <p className={`text-base leading-relaxed ${darkMode ? 'text-zinc-300' : 'text-zinc-600'}`}>
                 I am a Lead Full Stack Engineer and UI Architect with over half a decade of hands-on experience crafting high-performance web products. From initial Figma designs to scalable serverless microservices and Gemini AI integrations, I bridge the gap between aesthetic design and engineering rigor.

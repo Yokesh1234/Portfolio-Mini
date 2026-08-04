@@ -1,7 +1,7 @@
 import { Project, Skill, ExperienceItem, Testimonial, StatItem } from '../types';
 
 export const PERSONAL_INFO = {
-  name: 'Alex Rivera',
+  name: 'Ramya shree',
   title: 'Lead Full Stack Engineer & UI Architect',
   headline: 'Designing Beautiful Digital Experiences.',
   subtitle: 'I build modern web applications focused on performance, user experience, and clean design.',
@@ -17,7 +17,7 @@ export const PERSONAL_INFO = {
     dribbble: 'https://dribbble.com',
     email: 'mailto:alex.rivera@example.com',
   },
-  avatarUrl: '/Images/pic.png',
+  avatarUrl: 'Images/pic.png',
   aboutImageUrl: 'Images/pic.png',
 };
 

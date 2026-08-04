@@ -97,7 +97,7 @@ export const Navbar: React.FC<NavbarProps> = ({
             </div>
             <div className="flex flex-col">
               <span className={`font-semibold tracking-tight text-base ${darkMode ? 'text-white' : 'text-zinc-900'}`}>
-                Alex Rivera
+                Ramya shree
               </span>
               <span className="text-xs text-indigo-500 font-medium -mt-0.5">
                 Full Stack Architect
