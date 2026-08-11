@@ -11,7 +11,7 @@ export const PERSONAL_INFO = {
   availability: 'Available for Select Projects & Consulting',
   resumeUrl: '#resume',
   socials: {
-    github: 'https://github.com',
+    github: 'https://github.com/yokeshinfra',
     linkedin: 'https://linkedin.com',
     instagram: 'https://instagram.com/wisperoframya',
     twitter: 'https://twitter.com',
