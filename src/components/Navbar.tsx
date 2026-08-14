@@ -26,7 +26,6 @@ const NAV_ITEMS = [
   { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills' },
   { id: 'experience', label: 'Experience' },
-  { id: 'testimonials', label: 'Reviews' },
   { id: 'contact', label: 'Contact' },
 ];
 
