@@ -53,7 +53,7 @@ export const Footer: React.FC<FooterProps> = ({ darkMode }) => {
                 {PERSONAL_INFO.name}
               </p>
               <p className="text-xs text-zinc-500">
-                © {new Date().getFullYear()} • Crafted with React & Tailwind
+                © {new Date().getFullYear()} • Yokesh
               </p>
             </div>
           </div>
